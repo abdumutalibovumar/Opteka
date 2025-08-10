@@ -1,0 +1,122 @@
+.lekar {
+  background: #ffffff;
+  color: #222;
+  font-family: Roboto, sans-serif;
+  padding: 50px 20px;
+  min-height: 100vh;
+  margin-top: 30px;
+
+  .lekar_in_h2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 50px;
+  }
+
+  .lekar__title {
+    font-size: 2.5rem;
+    text-align: center;
+    color: #000000;
+    margin-bottom: 40px;
+  }
+
+  .lekar__form {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+
+    .lekar__input {
+      width: 100%;
+      max-width: 400px;
+      padding: 12px 20px;
+      font-size: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+      transition: 0.3s ease;
+
+      &:focus {
+        border-color: #28a745;
+        box-shadow: 0 0 6px rgba(40, 167, 69, 0.4);
+      }
+    }
+  }
+
+  .lekar__results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    .img {
+      width: 240px;
+      height: 240px;
+    }
+  }
+
+  .lekar__card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+
+    &:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 12px 25px rgba(40, 167, 69, 0.2);
+      border-color: rgba(40, 167, 69, 0.5);
+    }
+
+    img {
+      width: 100%;
+      max-width: 240px;
+      height: 240px;
+      object-fit: contain;
+      border-radius: 12px;
+      margin-bottom: 15px;
+      background-color: #fff;
+      padding: 10px;
+      transition: transform 0.3s ease;
+
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+
+    h3 {
+      font-size: 1.3rem;
+      color: #000000;
+      margin-bottom: 8px;
+    }
+
+    p {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 12px;
+      min-height: 50px;
+    }
+
+    .price {
+      font-weight: 600;
+      border-radius: 8px;
+      background: #28a745;
+      color: #ffffff;
+      font-size: 1.1rem;
+      width: 160px;
+      height: 42px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.3s ease, transform 0.2s ease;
+
+      &:hover {
+        background: #218838;
+        transform: scale(1.05);
+      }
+    }
+  }
+}

@@ -1,0 +1,128 @@
+.aksia-page {
+  background: #ffffff;
+  color: #222;
+  font-family: Roboto, sans-serif;
+  padding: 50px 20px;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.aksia-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+
+  &:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 12px 24px rgba(40, 167, 69, 0.15);
+    border-color: rgba(40, 167, 69, 0.5);
+  }
+
+  img {
+    width: 100%;
+    max-width: 240px;
+    height: 240px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    background-color: #fff;
+    padding: 10px;
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: scale(1.05);
+    }
+  }
+
+  h2 {
+    font-size: 1.3rem;
+    color: #000000;
+    margin-bottom: 8px;
+  }
+
+  p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 12px;
+    min-height: 50px;
+  }
+
+  .price-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    .old {
+      text-decoration: line-through;
+      color: #bbb;
+      font-size: 1rem;
+    }
+
+    .new {
+      font-weight: 600;
+      border-radius: 8px;
+      background: #28a745;
+      color: #ffffff;
+      font-size: 1.1rem;
+      padding: 8px 16px;
+      transition: background 0.3s ease, transform 0.2s ease;
+
+      &:hover {
+        background: #218838;
+        transform: scale(1.05);
+      }
+    }
+  }
+}
+
+.about {
+  padding: 60px 20px;
+  background: #f8f9fa;
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+
+    @media(min-width: 768px) {
+      flex-direction: row;
+      justify-content: space-between;
+    }
+  }
+
+  &__text {
+    flex: 1;
+    max-width: 600px;
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #28a745;
+    }
+
+    p {
+      font-size: 1rem;
+      color: #444;
+      line-height: 1.6;
+    }
+  }
+
+  &__image {
+    flex: 1;
+    max-width: 400px;
+
+    img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+  }
+}
